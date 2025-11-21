@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Razas de Gatos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      padding: 20px 0;
+    }
+    h1 {
+      color: #333;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    h2 {
+      margin-top: 10px;
+      color: #444;
+    }
+    p {
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Razas de Gatos</h1>
+    <p>Conoce algunas de las razas de gatos más populares del mundo.</p>
+  </header>
+
+  <section class="grid">
+    <div class="card">
+      <img src="imagenes/gato1.jpg" alt="Gato Persa">
+      <h2>Gato Persa</h2>
+      <p>Conocido por su pelaje largo y su cara achatada. Es tranquilo y cariñoso.</p>
+    </div>
+
+    <div class="card">
+      <img src="imagenes/gato2.jpg" alt="Gato Siamés">
+      <h2>Gato Siamés</h2>
+      <p>De ojos azules y cuerpo estilizado. Son muy sociables y vocales.</p>
+    </div>
+
+    <div class="card">
+      <img src="imagenes/gato3.jpg" alt="Maine Coon">
+      <h2>Maine Coon</h2>
+      <p>Una de las razas más grandes. Amigables, robustos y excelentes compañeros.</p>
+    </div>
+
+    <div class="card">
+      <img src="imagenes/gato4.jpg" alt="Bengalí">
+      <h2>Bengalí</h2>
+      <p>Su pelaje moteado recuerda a un leopardo. Es activo y muy curioso.</p>
+    </div>
+  </section>
+</body>
+</html>
